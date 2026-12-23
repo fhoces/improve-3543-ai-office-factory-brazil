@@ -1,0 +1,11 @@
+Made-up files, for execution only. No number from them is reported.
+passed: 03_exposure runs
+passed: no weights file means equal weights
+passed: 05_panel runs
+passed: cell counts equal the made-up workers
+passed: closed contracts and public employers are kept apart
+passed: 06_table2 runs
+passed: the planted effect is inside the 95 percent interval
+passed: 2SLS equals the dummy-variable formula
+passed: OLS equals statsmodels
+passed: clustered error equals statsmodels up to the count of nested effects

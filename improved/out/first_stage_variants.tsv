@@ -1,0 +1,9 @@
+values	baseline	column	extra_control	coef	se	paper	paper_weights
+equal	all	1	none	0.715216	0.008005	0.402000	value
+equal	all	2	none	0.673479	0.009095	0.390000	value
+equal	all	2	nonai	-0.124687	0.013039		
+equal	all	4	none	0.687472	0.009104	0.386000	value
+equal	ai	1	none	0.493201	0.010017	0.402000	value
+equal	ai	2	none	0.444956	0.010445	0.390000	value
+equal	ai	2	nonai	0.041634	0.006248		
+equal	ai	4	none	0.433935	0.010996	0.386000	value

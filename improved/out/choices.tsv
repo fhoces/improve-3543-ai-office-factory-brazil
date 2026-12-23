@@ -1,0 +1,22 @@
+choice	options	chosen	why	place in the paper
+AI software	the class IA-01 only; the three classes of the group IA (artificial intelligence, expert systems, language processing)	the group IA	with the group, the number of owners by year follows Figure 2 (about 200 in 2003); with IA-01 alone it is less than half	PDF p. 14, 17
+year of a registration	year of deposit; year of the certificate	year of deposit	the paper says software counts from the year it was created; the open tables give the deposit date, and with it the count of registrations 1987 to 2024 is 47,525 against 47,427	PDF p. 14, 22
+registrations kept	all deposits; those with a certificate	all deposits	closest to the printed total (certificates give 46,559)	PDF p. 14
+corpus of the text model	registrations and occupations together; one of them	together	the paper weights words over the entire corpus and compares the two kinds of document	PDF p. 60, 61
+text of an occupation	task statements; also the names of task areas	task statements	the paper speaks of tasks	PDF p. 17
+accents and case	kept; removed	removed	the registry tables hold mixed spellings of the same word	not stated
+singular values	exact; randomized with 30 passes	randomized	same sums to about four digits and far faster	PDF p. 61
+software in the baseline by language	AI software only; all software	AI software deposited before 2003	the symbol in equation 7 is AI exposure by language before 2003; the first plan took all software because the paper counts 595 languages. The first stage of Table 1 decided, before any employment result. With equal weights it is 0.445 with AI software and 0.673 with all, against 0.390 in the paper, which weights by value (out/first_stage_variants.tsv). With all software the first stage turns negative once non-AI exposure is a control	PDF p. 24, 38
+map from typed language names to tags	none printed	our rules in code/languages.py	needed, not printed	PDF p. 62, 63, 64
+mailing lists (Gmane)	add them; leave them out	left out	the paper does not name the lists; Table A19, panel 3, uses Stack Overflow alone and prints 0.0203	PDF p. 17, 64, and Table A19
+years with no AI post	zero; missing	zero	the instrument is a running sum from 2003, and Stack Overflow opens in 2008	PDF p. 24
+control for exposure to U.S. AI patents	build it; leave it out	left out	the paper does not say how English patents are compared with Portuguese tasks	PDF p. 23
+IT workers	list of occupations	families 1236, 1425, 2122, 2123, 2124, 3133, 3171, 3172	computing occupations of CBO 2002; no list is printed	PDF p. 17
+government employees	public legal nature of the employer; statutory contract	public legal nature	the paper says government employees; switch --public	PDF p. 17
+military	occupations whose code begins with 0	left out	the group of armed forces, police and firefighters	PDF p. 17
+employment	contracts open on 31 December; all contracts of the year	open on 31 December	the usual stock; switch --stock	PDF p. 16
+years of schooling	mapping of eleven codes	0, 3, 5, 7, 9, 10.5, 12, 14, 16, 18, 22	usual years at each level, secondary outcomes only	not stated
+standard errors	clustered by occupation, small-sample factor that does not count the nested occupation effects	as stated	the usual rule of the packages that absorb effects	PDF p. 22
+weight of a registration	value estimated from share prices; equal weights	equal weights	the value step is not in this repository because of the terms of the exchange (report, section 3); the paper's Table A18, panel A, uses equal weights too. The reason is the terms, not a result: an earlier local run used value weights	PDF p. 22, 37, 64, 74
+sample for normalizing exposure and instrument	all occupation-years of the file; the estimation sample	all civilian, non-computing occupations, 2003 to 2024	the paper says mean zero and standard deviation one	PDF p. 22
+words of one letter	kept; dropped	dropped	the usual rule of the text library; it drops single letters such as the name of the language C	not stated

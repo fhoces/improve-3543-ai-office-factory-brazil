@@ -1,0 +1,11 @@
+employment_files,table,column,outcome,method,coef,se,n,occupations,paper,paper_n,paper_weights
+North region (7 of 27 states),Table A18 A,1,log_emp,2SLS,-0.6837987010105231,0.31239071517847194,43338,2432,0.0208,,equal
+North region (7 of 27 states),Table A18 A,2,log_age,2SLS,-0.04428781064392788,0.06363884735607103,43338,2432,-0.00344,,equal
+North region (7 of 27 states),Table A18 A,3,log_school,2SLS,-0.11055676698991944,0.05989916780014965,43331,2432,-0.00188,,equal
+North region (7 of 27 states),Table A18 A,4,log_tenure,2SLS,0.046143455140564935,0.2479913564205857,43338,2432,-0.014,,equal
+North region (7 of 27 states),Table A18 A,5,log_wage,2SLS,-0.07160740636675118,0.14371006345282983,43156,2427,0.00139,,equal
+North region (7 of 27 states),Table 2 A,1,log_emp,2SLS,-1.4818590775909268,1.0180099968699188,43338,2432,0.0344,50441.0,value
+North region (7 of 27 states),Table 2 A,4,log_emp,2SLS,-0.8899595433059593,0.48779744490592736,43336,2432,0.019,50364.0,value
+North region (7 of 27 states),Table 2 B,1,log_emp,OLS,-0.06594974793187648,0.024642745168426853,43338,2432,0.00425,50441.0,value
+North region (7 of 27 states),Table 2 B,2,log_emp,OLS,-0.04415125037133088,0.02745160601991518,43338,2432,0.00256,50441.0,value
+North region (7 of 27 states),Table A17 D (no controls),1,log_emp,2SLS,0.04924477647567068,0.05377119048029531,46768,2506,0.0448,,value

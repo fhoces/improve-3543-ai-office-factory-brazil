@@ -1,0 +1,33 @@
+Checks of 23 December 2026, with equal weights. "Paper" is the number printed in the working paper (revision of June 2026), "here" is this code.
+The paper's main tables weight each registration by a value estimated from share prices. Table A18, panel A, uses equal weights, as here.
+
+DATA (whole country)
+registrations deposited 1987 to 2024      paper 47,427      here 47,525      +0.2 percent    close
+occupations with task lists               paper 2,641       here 2,669       +1.1 percent    close
+unique tasks                              paper 49,660      here 46,489      -6.4 percent    not matched
+tasks per occupation                      paper 64          here 65.3        +2 percent      close
+owners of AI software, 2024, Figure 2     paper about 3,700 (read off the figure)   here 3,442 (persons included; firms only 2,595)   about -7 percent
+growth of those owners, 2013 to 2024      paper 409 percent here 335 percent (all owners by tax number), 433 percent (by name), 427 percent (firms only)
+AI questions on Stack Overflow by 2024    paper about 235 thousand (read off the figure)   here 287 thousand (275 thousand still online)   about +22 percent    not matched
+
+FIRST STAGE (whole country, no employment data needed). The paper prints none with equal weights. Beside it: Table 1, weighted by value
+column 1, occupation and year effects     paper 0.402 (0.0157)   here 0.493 (0.010)   not within 4 percent
+column 2, with one-digit by year          paper 0.390 (0.0159)   here 0.445 (0.010)   not within 4 percent (14 percent above)
+column 4, with two-digit by year          paper 0.386 (0.0172)   here 0.434 (0.011)   not within 4 percent
+observations                              paper 56,568      here 57,618
+column 2 plus exposure to non-AI software paper not printed      here 0.042 (0.006)   the instrument is nearly absorbed
+
+EMPLOYMENT (North region only: 7 of 27 states. Not the paper's population, so no verdict of match)
+Table A18, panel A, column 1, equal weights   paper 0.0208 (0.0069), observations not printed   North -0.684 (0.312), 43,338 observations
+Table A17, panel D, no controls               paper 0.0448 (0.0098), weighted by value          North 0.049 (0.054), 46,768 observations
+All rows: out/table2.csv
+The two rows above have opposite signs. Neither tests the paper: the region is another population, and with the controls the instrument
+adds little (first stage in the region 0.035, F 32).
+
+SECOND WAY (own text weights, exact singular values, plain loops, the R package fixest), equal weights
+first stage, column 2                     this code 0.445   second way 0.446
+North, Table A18, panel A, column 1       this code -0.684 (0.312)   second way -0.675 (0.313)
+North, no controls                        this code 0.049 (0.054)    second way 0.050 (0.054)
+
+The main number of the paper, 0.0217 (Table 2, panel A, column 2), has not been computed: it needs the employment files of the whole country
+and the values from share prices, a step that is not in this repository.
