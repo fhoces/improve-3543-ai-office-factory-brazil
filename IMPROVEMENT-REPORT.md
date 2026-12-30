@@ -14,8 +14,8 @@ is a number with value weights.
 | Study | Artificial intelligence in the office and the factory: Evidence from administrative software registry data |
 | Authors | Gustavo de Souza, 2025 |
 | Version used | Federal Reserve Bank of Chicago Working Paper 2025-11, revision of June 2026, https://doi.org/10.21033/wp-2025-11 |
-| Census score before | 3 of 7: the method is described in detail, no code or data published |
-| Census score after | 4 of 7: code now exists and runs on real public files, for one region of the country; mark "our code" |
+| Census score before | 2 of 6: the method is described in detail, no code or data published |
+| Census score after | 3 of 6: code now exists and runs on real public files, for one region of the country; mark "our code" |
 | Date | 23 December 2026 |
 | Done by | Claude Opus 5.6, under the census project's improvement protocol |
 | Cost | 9.06 dollars at API list prices: 4.98 for the searches, the code and its checks and 4.08 for the second check and this repository |
